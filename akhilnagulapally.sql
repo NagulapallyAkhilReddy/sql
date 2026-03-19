@@ -198,6 +198,34 @@ where
 
 
 
+-----ASSESSMENT-----
+---1--- get all records from stock fundamentals table whose current ratio is greater than 3
+--and market cap is less than 500 million usd
+select
+    *
+from
+    endeavour.stock_fundamentals sf
+where
+    sf.current_ratio >3 and sf.market_cap <500000000
+
+
+
+---2---get count of records, sum of market cap and avg of current ratio of stocks whose current
+--ratio is greater than 3 and market cap is less than 500 million USD
+select
+    count(*) as no_of_records,
+    sum(sf.market_cap) as Sum_of_market_cap,
+    avg(sf.current_ratio) as Avg_cr
+from
+    endeavour.stock_fundamentals sf
+where
+    sf.current_ratio >3
+  and
+    sf.market_cap <500000000
+                     
+
+
+
 
 
 
