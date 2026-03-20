@@ -222,7 +222,7 @@ where
     sf.current_ratio >3
   and
     sf.market_cap <500000000
-                     
+
 
 
 
