@@ -298,4 +298,3 @@ from
 order by
     sf.market_cap desc
     limit 10
-             
