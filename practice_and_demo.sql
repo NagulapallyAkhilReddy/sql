@@ -453,4 +453,3 @@ where
                                         and sph.ticker_symbol >sph2.ticker_symbol
 order by
     sph.ticker_symbol
-                                        
